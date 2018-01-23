@@ -7,6 +7,7 @@ Se puede conectar con n servidores Oracle remotos.
 Muestra un gráfico con el porcentaje de memoria utilizada.
 El usuario indica el porcentaje máximo de memoria utilizada.
 Cuando se detecta un CIM (consumo inesperado de memoria) guardará en un log la fecha, hora, el usuario y las posibles consultas que pudieron provocarlo.
+Disponible en inglés y en español
 
 ## Plataforma tecnológica
 Lenguaje Java.
